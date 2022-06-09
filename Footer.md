@@ -1,4 +1,4 @@
-Для основных страниц
+Блок для основных страниц:
 ```html
     <script type="module" src="./js/main.js"></script>
   </body>
