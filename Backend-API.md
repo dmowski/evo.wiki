@@ -2,7 +2,6 @@
 
 
 ## Graph API
-/*
 Данные для чарта
 GET /api/v1/chart.get
 req.json({
@@ -13,32 +12,31 @@ req.json({
   }
 });
 Ответ:
-*/
-// res.json({
-//   сhart: Array(93)
-//   0:
-//       {
-//         date: "2022-03-01"
-//         lines: {
-//           line1: {index1: 0.109085, index2: 0.114064, index3: 0.24928},
-//           line2: {index1: 0.109085, index2: 0.114064, index3: 0.24928}}
-//       }
-//   1:
-//       {
-//         date: "2022-03-02"
-//         lines: {
-//           line1: {index1: 0.109085, index2: 0.114064, index3: 0.24928},
-//           line2: {index1: 0.109085, index2: 0.114064, index3: 0.24928}}
-//       }
-//   ...
-//       92: {
-//   date: "2022-06-01"
-//   lines: {
-//     line1: {index1: 0.109085, index2: 0.114064, index3: 0.24928},
-//     line2: {index1: 0.109085, index2: 0.114064, index3: 0.24928}}
-// }
-// }
-// }
+ res.json({
+   сhart: Array(93)
+   0:
+       {
+         date: "2022-03-01"
+         lines: {
+           line1: {index1: 0.109085, index2: 0.114064, index3: 0.24928},
+           line2: {index1: 0.109085, index2: 0.114064, index3: 0.24928}}
+       }
+   1:
+       {
+         date: "2022-03-02"
+         lines: {
+           line1: {index1: 0.109085, index2: 0.114064, index3: 0.24928},
+           line2: {index1: 0.109085, index2: 0.114064, index3: 0.24928}}
+       }
+   ...
+       92: {
+   date: "2022-06-01"
+   lines: {
+     line1: {index1: 0.109085, index2: 0.114064, index3: 0.24928},
+     line2: {index1: 0.109085, index2: 0.114064, index3: 0.24928}}
+ }
+ }
+ }
 
 ## Dialog constructor
 
