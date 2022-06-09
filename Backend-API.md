@@ -152,14 +152,12 @@ _Параметры:_
 GET api/v1/dialo_graph.get
 
 Запрос:
-
 ``` jso 
 {
 "graph_id": 1
 } 
-  
+```
 Ответ:
-
 ``` json
 {
   "id": 1,
@@ -194,15 +192,18 @@ GET api/v1/dialo_graph.get
 
 GET api/v1/dialo_graph.list
 
-`res.json({`  
-    `graph_list: [`  
-      `{`  
-        `id: 1,`  
-        `title: "Диалоговый скрипт 1",`  
-      `},`  
-      `{`  
-        `id: 2,`  
-        `title: "Диалоговый скрипт 2",`  
-      `},`  
-    `],`  
-  `});`  
+Ответ:
+``` json  
+    {
+  "graph_list": [
+    {
+      "id": 1,
+      "title": "Диалоговый скрипт 1"
+    },
+    {
+      "id": 2,
+      "title": "Диалоговый скрипт 2"
+    }
+  ]
+}
+```
