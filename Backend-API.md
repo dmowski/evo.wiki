@@ -23,13 +23,7 @@
 
 ```
 
-
-
-
-
 ## Graph API
-
-***
 
 ### Данные для чарта
 
@@ -98,7 +92,7 @@ GET /api/v1/chart.get
   ]
 }
 ```  
-
+***
 ## Dialog constructor
 ### Отправка диалогового скрипта:
 
@@ -147,6 +141,7 @@ _Параметры:_
     position_x  
     position_y  
 
+***
 ### Запрос диалогового скрипта для просмотра / редактирования
 
 GET api/v1/dialo_graph.get
@@ -187,7 +182,7 @@ GET api/v1/dialo_graph.get
 }
 ```
 
-
+***
 ### Список имеющихся на сервере графов
 
 GET api/v1/dialo_graph.list
