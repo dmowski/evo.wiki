@@ -24,6 +24,3 @@
 
 --------
 
-Архив с готовыми файлами
-[Result 09.06.2022.zip](https://github.com/dmowski/evo/files/8872086/Result.09.06.2022.zip)
-
