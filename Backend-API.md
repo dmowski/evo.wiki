@@ -44,38 +44,34 @@ GET /api/v1/chart.get
  `}`  
 
 ## Dialog constructor
-
-
-/*
-Отправка диалогового скрипта:
+### Отправка диалогового скрипта:
 
 POST api/v1/dialo_graph.update
 
--------
-{
-    "id": 1,
-    "title": "Заголовок диалогового графа",
-    "graph": [
-        {
-            "node_type": "intent",
-            "node_name": "greet",
-            "node_content": "hey\nhey there\nhello\nhi\ngood morning",
-            "node_links": ["greet"],
-            "node_views": 0,
-            "position_x": 10,
-            "position_y": 10
-        },
-        {
-            "node_type": "skill",
-            "node_name": "greet",
-            "node_content": "hey\nhey there\nhello\nhi\ngood morning",
-            "node_links": [],
-            "node_views": 0,
-            "position_x": 10,
-            "position_y": 10
-        }
-    ]
-}
+`{`  
+    `"id": 1,`  
+    `"title": "Заголовок диалогового графа",`  
+    `"graph": [`  
+        `{`  
+            `"node_type": "intent",`  
+            `"node_name": "greet",`  
+            `"node_content": "hey\nhey there\nhello\nhi\ngood morning",`  
+            `"node_links": ["greet"],`  
+            `"node_views": 0,`  
+            `"position_x": 10,`  
+            `"position_y": 10`  
+        `},`  
+        `{`  
+            `"node_type": "skill",`  
+            `"node_name": "greet",`  
+            `"node_content": "hey\nhey there\nhello\nhi\ngood morning",`  
+            `"node_links": [],`  
+            `"node_views": 0,`  
+            `"position_x": 10,`  
+            `"position_y": 10`  
+        `}`  
+    `]`  
+`}`  
 
 -------
 
