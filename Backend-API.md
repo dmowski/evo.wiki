@@ -151,35 +151,43 @@ _Параметры:_
 
 GET api/v1/dialo_graph.get
 
-`req.json(`  
-`{"graph_id": 1}`  
-`)`
-  
- `res.json({`  
-    `id: 1,`  
-    `title: "Заголовок диалогового графа",`  
-    `graph: [`  
-      `{`  
-        `node_type: "intent",`  
-        `node_name: "greet",`  
-        `node_content: "hey\nhey there\nhello\nhi\ngood morning",`  
-        `node_links: ["greet"],`  
-        `node_views: 0,`  
-        `position_x: 100,`  
-        `position_y: 100`  
-      `},`  
-      `{`  
-        `node_type: "skill",`  
-        `node_name: "greet",`  
-        `node_content: "hey\nhey there\nhello\nhi\ngood morning",`  
-        `node_links: [],`  
-        `node_views: 0,`  
-        `position_x: 300,`  
-        `position_y: 300`  
-      `},`  
-    `],`  
-  `});`  
+Запрос:
 
+``` jso 
+{
+"graph_id": 1
+} 
+  
+Ответ:
+
+``` json
+{
+  "id": 1,
+  "title": "Заголовок диалогового графа",
+  "graph": [
+    {
+      "node_type": "intent",
+      "node_name": "greet",
+      "node_content": "hey\nhey there\nhello\nhi\ngood morning",
+      "node_links": [
+        "greet"
+      ],
+      "node_views": 0,
+      "position_x": 100,
+      "position_y": 100
+    },
+    {
+      "node_type": "skill",
+      "node_name": "greet",
+      "node_content": "hey\nhey there\nhello\nhi\ngood morning",
+      "node_links": [],
+      "node_views": 0,
+      "position_x": 300,
+      "position_y": 300
+    }
+  ]
+}
+```
 
 
 ### Список имеющихся на сервере графов
