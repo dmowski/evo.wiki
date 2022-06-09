@@ -2,7 +2,9 @@
 
 
 ## Graph API
+
 Данные для чарта
+
 GET /api/v1/chart.get
 req.json({
     data: {
