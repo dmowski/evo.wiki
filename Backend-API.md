@@ -91,34 +91,34 @@ _Параметры:_
 
 GET api/v1/dialo_graph.get
 
-`req.json(  `
-`{"graph_id": 1}  `
+`req.json(`  
+`{"graph_id": 1}`  
 `)`
   
- `res.json({  `
-    `id: 1,  `
-    `title: "Заголовок диалогового графа",  `
-    `graph: [  `
-      `{  `
-        `node_type: "intent",  `
-        `node_name: "greet",  `
-        `node_content: "hey\nhey there\nhello\nhi\ngood morning",  `
-        `node_links: ["greet"],  `
-        `node_views: 0,  `
-        `position_x: 100,  `
-        `position_y: 100  `
-      `},  `
-      `{  `
-        `node_type: "skill",  `
-        `node_name: "greet",  `
-        `node_content: "hey\nhey there\nhello\nhi\ngood morning",  `
-        `node_links: [],  `
-        `node_views: 0,  `
-        `position_x: 300,  `
-        `position_y: 300  `
-      `},  `
-    `],  `
-  `});  `
+ `res.json({`  
+    `id: 1,`  
+    `title: "Заголовок диалогового графа",`  
+    `graph: [`  
+      `{`  
+        `node_type: "intent",`  
+        `node_name: "greet",`  
+        `node_content: "hey\nhey there\nhello\nhi\ngood morning",`  
+        `node_links: ["greet"],`  
+        `node_views: 0,`  
+        `position_x: 100,`  
+        `position_y: 100`  
+      `},`  
+      `{`  
+        `node_type: "skill",`  
+        `node_name: "greet",`  
+        `node_content: "hey\nhey there\nhello\nhi\ngood morning",`  
+        `node_links: [],`  
+        `node_views: 0,`  
+        `position_x: 300,`  
+        `position_y: 300`  
+      `},`  
+    `],`  
+  `});`  
 
 
 
@@ -126,15 +126,15 @@ GET api/v1/dialo_graph.get
 
 GET api/v1/dialo_graph.list
 
-`res.json({  `
-    `graph_list: [  `
-      `{  `
-        `id: 1,  `
-        `title: "Диалоговый скрипт 1",  `
-      `},  `
-      `{  `
-        `id: 2,  `
-        `title: "Диалоговый скрипт 2",  `
-      `},  `
-    `],  `
-  `});  `
+`res.json({`  
+    `graph_list: [`  
+      `{`  
+        `id: 1,`  
+        `title: "Диалоговый скрипт 1",`  
+      `},`  
+      `{`  
+        `id: 2,`  
+        `title: "Диалоговый скрипт 2",`  
+      `},`  
+    `],`  
+  `});`  
